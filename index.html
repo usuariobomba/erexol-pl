@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+
+  <script src="js/jquery.min.js"></script>
+
+
+
+
+
+
+
+
+  <meta charset="UTF-8">
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Wsparcie Męskiego Zdrowia</title>
+  <link rel="stylesheet" href="css/normalize.min.css">
+  <link rel="stylesheet" href="css/owl.carousel.min.css">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap">
+  <link rel="stylesheet" href="css/index.css">
+  <style>
+    [type="submit"]:disabled {
+      display: none !important;
+    }
+
+    .ring-loading {
+      width: 10px;
+      height: 10px;
+      padding: 15px !important;
+      border: 7px dashed #000;
+      border-radius: 100%;
+      display: none;
+      margin: 10px auto !important;
+      animation: loadingD 1.5s 0.3s cubic-bezier(0.17, 0.37, 0.43, 0.67) infinite;
+    }
+
+    [type="submit"]:disabled+.ring-loading {
+      display: block !important;
+    }
+
+    @keyframes loadingD {
+      0% {
+        transform: rotate(0deg);
+      }
+
+      50% {
+        transform: rotate(180deg);
+      }
+
+      100% {
+        transform: rotate(360deg);
+      }
+    }
+  </style>
+  <!-- Global site tag (gtag.js) - Google Ads -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17904893624"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'AW-17904893624');
+  </script>
+</head>
+
+<body>
+  <section class="top">
+    <div class="container">
+      <div class="top__wrapper">
+        <div class="logo lt0">Erexol - Wsparcie Męskiego Zdrowia</div>
+        <div class="top__items hidden-xs">
+          <div class="top__item">
+            <img src="images/top1.png">
+            <p class="lt1">POLECANE PRZEZ EKSPERTÓW*</p>
+          </div>
+          <div class="top__item">
+            <img src="images/top2.png">
+            <p class="lt2">PONAD MILION POZYTYWNYCH OPINII</p>
+          </div>
+        </div>
+        <div class="visible-xs owl-carousel">
+          <div class="top__item">
+            <img src="images/top1.png">
+            <p class="lt1">POLECANE PRZEZ EKSPERTÓW*</p>
+          </div>
+          <div class="top__item">
+            <img src="images/top2.png">
+            <p class="lt2">PONAD MILION POZYTYWNYCH OPINII</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="main">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-7 col-md-8">
+          <div class="section-title lt5">
+            Wsparcie Męskiego Komfortu<span>*W oparciu o naturalne składniki</span>
+          </div>
+          <div class="main__items">
+            <ul class="main__list">
+              <li class="lt6">Wspiera naturalną odporność</li>
+              <li class="lt7">
+                Wspiera funkcjonowanie prostaty
+              </li>
+              <li class="lt8">
+                Pomaga utrzymać komfort układu moczowego
+              </li>
+            </ul>
+            <div class="myPodp hidden-sm">
+              <img class="prod1" src="images/prod1.png">
+              <p>
+                Maksymalny efekt uzyskuje się przy łącznym stosowaniu Kapsułki
+                Erexol i żel Apexol
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-5 col-md-4">
+          <div class="forma">
+            <div class="timer">
+              <div class="timer__text lt9">Oferta ograniczona czasowo</div>
+            </div>
+            <div class="prices">
+              <div class="prices__title lt10">cena specjalna</div>
+              <div class="price__new">
+                <span class="new_price_val"></span>
+                <span class="new_price_cur"></span>
+              </div>
+            </div>
+            <form class="form" id="orderForm">
+              <div class="form__list">
+                <div class="form__item">
+                  <i aria-hidden="true" class="fa fa-user"></i><input name="name" placeholder="Imię" type="text"
+                    class="ym-record-keys" autocomplete="disable" required="" minlength="2">
+                </div>
+                <div class="form__item">
+                  <i aria-hidden="true" class="fa fa-phone-alt"></i><input name="phone" placeholder="Telefon" type="tel"
+                    class="ym-record-keys" autocomplete="disable" required="" minlength="8" maxlength="18">
+                </div>
+                <button class="form__btn lt12" type="submit">Zamów</button>
+                <div class="ring-loading"></div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="prost">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-1 col-lg-2"></div>
+        <div class="col-md-10 col-lg-8">
+          <div class="section-title lt14">
+            Erexol to...
+            <p>
+              ... unikalne połączenie naturalnych składników, które
+              wspierają prawidłowe krążenie i pomagają utrzymać
+              komfort męskich spraw.
+            </p>
+          </div>
+          <div class="prost__wrapper">
+            <span class="lt15">szybko. bezpiecznie. skutecznie.</span>
+            <hr>
+            <img class="hidden-xs" src="images/prod2.jpg"><img class="visible-xs" src="images/prod2_mob.jpg">
+          </div>
+          <p style="
+                color: #0091d6;
+                font-size: 16px;
+                font-weight: 400;
+                padding: 0 25px;
+                margin-top: 15px;
+                text-align: center;
+              ">
+            Dla uzyskania najlepszego efektu zaleca się stosowanie kapsułek
+            Erexol z żelem Apexol.
+          </p>
+        </div>
+        <div class="col-md-1 col-lg-2"></div>
+      </div>
+    </div>
+  </section>
+  <section class="osob">
+    <div class="container">
+      <div class="section-title lt16">Co jest wyjątkowego w Erexol?</div>
+      <div class="osob__items">
+        <div class="osob__item">
+          <img src="images/osob1.png">
+          <p class="lt17">KOMPATYBILNOŚĆ <br>Z ALKOHOLEM</p>
+        </div>
+        <div class="osob__item">
+          <img src="images/osob2.png">
+          <p class="lt18">SZYBKI I DŁUGOTRWAŁY EFEKT</p>
+        </div>
+        <div class="osob__item">
+          <img src="images/osob3.png">
+          <p class="lt19">ODPOWIEDNI DLA MĘŻCZYZN W KAŻDYM WIEKU</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="product">
+    <div class="container">
+      <div class="section-title lt20">
+        <span>Erexol</span>dla niego i dla niej
+      </div>
+      <div class="product__wrapper">
+        <div class="product__img hidden-sm" style="text-align: center">
+          <img src="images/prod3.png">
+          <p>
+            Maksymalny efekt uzyskuje się przy łącznym stosowaniu Kapsułki
+            Erexol i żel Apexol
+          </p>
+        </div>
+        <form class="form__horizontal hidden-xs">
+          <div class="form__top">
+            <div class="timer">
+              <div class="timer__text lt21">
+                Oferta ograniczona czasowo!
+              </div>
+            </div>
+            <div class="prices">
+              <div class="price__text lt22">Promocyjna<br>cena</div>
+              <div class="price__new">
+                <span class="new_price_val"><x-newprice>99</x-newprice></span>
+                <span class="new_price_cur"><x-currency>ZŁ</x-currency></span>
+              </div>
+            </div>
+          </div>
+          <div class="form__list">
+
+            <div class="form__item">
+              <i aria-hidden="true" class="fa fa-user"></i><input name="name" placeholder="Imię" type="text"
+                class="ym-record-keys" autocomplete="disable" required="" minlength="2">
+            </div>
+            <div class="form__item">
+              <i aria-hidden="true" class="fa fa-phone-alt"></i><input name="phone" placeholder="Telefon" type="tel"
+                class="ym-record-keys" autocomplete="disable" required="" minlength="8" maxlength="18">
+            </div>
+            <button class="form__btn lt24" type="submit">Zamów</button>
+            <div class="ring-loading"></div>
+          </div>
+        </form>
+        <div class="visible-xs">
+          <div class="forma">
+            <div class="timer">
+              <div class="timer__text lt26">Oferta ograniczona czasowo</div>
+            </div>
+            <div class="prices">
+              <div class="prices__title lt27">cena specjalna</div>
+              <div class="price__new">
+                <span class="new_price_val"><x-newprice>99</x-newprice></span>
+                <span class="new_price_cur"><x-currency>ZŁ</x-currency></span>
+              </div>
+            </div>
+            <form class="form">
+              <div class="form__list">
+                <div class="form__item">
+                  <i aria-hidden="true" class="fa fa-user"></i><input name="name" placeholder="Imię" type="text"
+                    class="ym-record-keys" autocomplete="disable" required="" minlength="2">
+                </div>
+                <div class="form__item">
+                  <i aria-hidden="true" class="fa fa-phone-alt"></i><input name="phone" placeholder="Telefon" type="tel"
+                    class="ym-record-keys" autocomplete="disable" required="" minlength="8" maxlength="18">
+                </div>
+                <button class="form__btn lt29" type="submit">Zamów</button>
+                <div class="ring-loading"></div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="help">
+    <div class="container">
+      <div class="section-title lt31">Jak pomoże mi Erexol?*</div>
+      <p style="
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 18px;
+            text-align: center;
+            padding-bottom: 30px;
+          ">
+        * Dla uzyskania najlepszego efektu zaleca się stosować razem Kapsułki
+        Erexol i żel Apexol
+      </p>
+      <div class="help__wrapper">
+        <img class="help__img hidden-xs" src="images/prod4.png"><img class="help__img visible-xs"
+          src="images/prod4_mob.png">
+        <div class="row hidden-xs">
+          <div class="col-sm-4">
+            <div class="help__item">
+              <img src="images/help1.png"><span class="lt32">Ekstrakt z owoców palmy karłowatej</span>
+
+              <p>
+                Wspiera prawidłowe funkcjonowanie prostaty. Ekstrakt pomaga utrzymać naturalną równowagę organizmu.
+              </p>
+            </div>
+            <div class="help__item">
+              <img src="images/help2.png"><span class="lt34">Peruwiańska Maca</span>
+
+              <p>
+                Pomaga utrzymać komfort układu moczowego. Wspiera ogólne samopoczucie i witalność mężczyzny.
+              </p>
+            </div>
+          </div>
+          <div class="col-sm-4"></div>
+          <div class="col-sm-4">
+            <div class="help__item">
+              <img src="images/help4.png"><span class="lt38">Ekstrakt z liści Cypru drobnokwiatowego i korzenia pokrzywy
+              </span>
+              <p class="lt39">
+                Cypr jest tradycyjnie stosowany dla wsparcia męskości. Pokrzywa posiada właściwości wzmacniające i
+                oczyszczające organizm.
+              </p>
+            </div>
+            <div class="help__item">
+              <img src="images/help5.png"><span class="lt40">Ekstrakt z korzenia żeń-szenia</span>
+
+              <p>
+                Cenny składnik dla mężczyzn. Ekstrakt wspiera witalność i energię oraz pomaga w stanach zmęczenia.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="owl-carousel visible-xs">
+          <div class="help__item">
+            <img src="images/help1.png"><span class="lt32">Ekstrakt z owoców palmy karłowatej</span>
+            <p class="lt33">Ekstrakt z owoców palmy karłowatej</p>
+            <p>
+              Wspiera prawidłowe funkcjonowanie prostaty. Ekstrakt pomaga utrzymać naturalną równowagę organizmu.
+            </p>
+          </div>
+          <div class="help__item">
+            <img src="images/help2.png"><span class="lt34">Peruwiańska Maca</span>
+
+            <p>
+              Pomaga utrzymać komfort układu moczowego. Wspiera ogólne samopoczucie i witalność mężczyzny.
+            </p>
+          </div>
+
+          <div class="help__item">
+            <img src="images/help4.png"><span class="lt38">Ekstrakt z liści Cypru drobnokwiatowego i korzenia pokrzywy
+            </span>
+            <p class="lt39">
+              Cypr jest tradycyjnie stosowany dla wsparcia męskości. Pokrzywa posiada właściwości wzmacniające i
+              oczyszczające organizm.
+            </p>
+          </div>
+          <div class="help__item">
+            <img src="images/help5.png"><span class="lt40">Ekstrakt z korzenia żeń-szenia</span>
+
+            <p>
+              Cenny składnik dla mężczyzn. Ekstrakt wspiera witalność i energię oraz pomaga w stanach zmęczenia.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="reviews">
+    <div class="container">
+      <div class="section-title lt52">
+        Opinie osób, które stosowały <span>Erexol</span>
+      </div>
+      <div class="row hidden-xs">
+        <div class="col-sm-4">
+          <div class="rev__item">
+            <img src="images/rev1.png"><span class="lt53">Lena, 43 l.</span>
+            <p class="lt54">
+              Mój mąż zaczął odczuwać pewien dyskomfort, który wpływał na nasze życie codzienne.
+              Namówiłam go na wypróbowanie <span>Erexol</span>. Po pewnym czasie zauważył
+              znaczną poprawę w komforcie życia. Jego samopoczucie jest teraz o wiele lepsze,
+              a my jesteśmy zadowoleni z efektów. Polecam!
+            </p>
+          </div>
+        </div>
+        <div class="col-sm-4">
+          <div class="rev__item">
+            <img src="images/rev2.png"><span class="lt55">Leon, 56 l.</span>
+            <p class="lt56">
+              Przez długi czas szukałem naturalnego wsparcia dla mojego organizmu.
+              Wiele metod nie przynosiło oczekiwanych rezultatów. Postanowiłem spróbować
+              <span>Erexol</span> i był to strzał w dziesiątkę. Czuję się teraz bardziej
+              energioczny i pewny siebie. Regularne stosowanie przyniosło oczekiwaną ulgę.
+            </p>
+          </div>
+        </div>
+        <div class="col-sm-4">
+          <div class="rev__item">
+            <img src="images/rev3.png"><span class="lt57">Ola, 27 l.</span>
+            <p class="lt58">
+              Mój partner miał gorsze dni, co wpływało na naszą relację.
+              Szukaliśmy naturalnego rozwiązania. Znajomi polecili nam
+              <span>Erexol</span>. To był świetny wybór! Jego witalność i energia
+              wróciły do normy. Teraz cieszymy się każdą chwilą razem.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="visible-xs owl-carousel">
+        <div class="rev__item">
+          <img src="images/rev1.png"><span class="lt53">Lena, 43 l.</span>
+          <p class="lt54">
+            Mój mąż zaczął odczuwać pewien dyskomfort, który wpływał na nasze życie codzienne.
+            Namówiłam go na wypróbowanie <span>Erexol</span>. Po pewnym czasie zauważył
+            znaczną poprawę w komforcie życia. Jego samopoczucie jest teraz o wiele lepsze,
+            a my jesteśmy zadowoleni z efektów. Polecam!
+          </p>
+        </div>
+        <div class="rev__item">
+          <img src="images/rev2.png"><span class="lt55">Leon, 56 l.</span>
+          <p class="lt56">
+            Przez długi czas szukałem naturalnego wsparcia dla mojego organizmu.
+            Wiele metod nie przynosiło oczekiwanych rezultatów. Postanowiłem spróbować
+            <span>Erexol</span> i był to strzał w dziesiątkę. Czuję się teraz bardziej
+            energioczny i pewny siebie. Regularne stosowanie przyniosło oczekiwaną ulgę.
+          </p>
+        </div>
+        <div class="rev__item">
+          <img src="images/rev3.png"><span class="lt57">Ola, 27 l.</span>
+          <p class="lt58">
+            Mój partner miał gorsze dni, co wpływało na naszą relację.
+            Szukaliśmy naturalnego rozwiązania. Znajomi polecili nam
+            <span>Erexol</span>. To był świetny wybór! Jego witalność i energia
+            wróciły do normy. Teraz cieszymy się każdą chwilą razem.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="top">
+    <div class="container">
+      <div class="top__wrapper">
+        <div class="logo lt0">Erexol</div>
+        <div class="top__items hidden-xs">
+          <div class="top__item">
+            <img src="images/top1.png">
+            <p class="lt1">ZALECANE PRZEZ SPECJALISTÓW EAA*</p>
+          </div>
+          <div class="top__item">
+            <img src="images/top2.png">
+            <p class="lt2">PONAD MILION POZYTYWNYCH OPINII</p>
+          </div>
+        </div>
+        <div class="visible-xs owl-carousel">
+          <div class="top__item">
+            <img src="images/top1.png">
+            <p class="lt1">ZALECANE PRZEZ SPECJALISTÓW EAA*</p>
+          </div>
+          <div class="top__item">
+            <img src="images/top2.png">
+            <p class="lt2">PONAD MILION POZYTYWNYCH OPINII</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="main">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-7 col-md-8">
+          <div class="section-title lt70">
+            Wsparcie Męskiego Komfortu<span>*W oparciu o naturalne składniki</span>
+          </div>
+          <div class="main__items">
+            <ul class="main__list">
+              <li class="lt71">Wspiera naturalną odporność</li>
+              <li class="lt72">
+                Wspiera funkcjonowanie prostaty
+              </li>
+              <li class="lt73">
+                Pomaga utrzymać komfort układu moczowego
+              </li>
+            </ul>
+            <div class="myPodp hidden-sm">
+              <img class="prod1" src="images/prod1.png">
+              <p>
+                Maksymalny efekt uzyskuje się przy łącznym stosowaniu Kapsułki
+                Erexol i żel Apexol
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-5 col-md-4">
+          <div class="forma">
+            <div class="timer">
+              <div class="timer__text lt74">Oferta ograniczona czasowo</div>
+            </div>
+            <div class="prices">
+              <div class="prices__title lt75">cena specjalna</div>
+              <div class="price__new">
+                <span class="new_price_val"></span>
+                <span class="new_price_cur"></span>
+              </div>
+            </div>
+            <form class="form">
+              <div class="form__list">
+
+                <div class="form__item">
+                  <i aria-hidden="true" class="fa fa-user"></i><input name="name" placeholder="Imię" type="text"
+                    class="ym-record-keys" autocomplete="disable" required="" minlength="2">
+                </div>
+                <div class="form__item">
+                  <i aria-hidden="true" class="fa fa-phone-alt"></i><input name="phone" placeholder="Telefon" type="tel"
+                    class="ym-record-keys" autocomplete="disable" required="" minlength="8" maxlength="18">
+                </div>
+                <button class="form__btn lt77" type="submit">Zamów</button>
+                <div class="ring-loading"></div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="footer">
+    <div class="container lt79">
+      <center>
+        <p>Galaxy Trade LTD</p>
+        <p>16 George street, London, UK. skype: Galaxy-trade, email: Galaxy-trade2000@gmail.com</p>
+        <p style="color:#666; font-size:12px; margin-top:10px;">
+          Wyniki mogą się różnić w zależności od osoby. Ten produkt jest suplementem diety i nie jest przeznaczony do
+          diagnozowania, leczenia ani zapobiegania jakiejkolwiek chorobie. Nie zastępuje porady lekarskiej ani
+          przepisanych leków.
+        </p>
+
+
+
+        <p class="conf-link doclinks">
+          <a class="nav-link" href="" onclick="window.open('/policy_en.php'); return false;">Privacy Policy</a>
+          |
+          <a class="nav-link" href="" onclick="window.open('/terms_en.php'); return false;">Terms & Conditions</a>
+        </p>
+
+
+      </center>
+    </div>
+  </section>
+
+  <script src="js/owl.carousel.min.js"></script>
+
+  <script src="js/main.js"></script>
+
+
+
+
+  <!-- Success Modal -->
+  <div id="successModal"
+    style="display:none; position:fixed; z-index:9999; left:0; top:0; width:100%; height:100%; overflow:auto; background-color:rgba(0,0,0,0.5); align-items:center; justify-content:center;">
+    <div
+      style="background-color:#fefefe; margin:auto; padding:20px; border:1px solid #888; width:90%; max-width:500px; border-radius:10px; text-align:center; position: relative; top: 50%; transform: translateY(-50%); box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);">
+      <h2 style="color:#28a745; margin-bottom:15px;">Dziękujemy! Twój заказ został przyjęty.</h2>
+      <p style="font-size:16px; color:#333; margin-bottom:20px;">
+        Dziękujemy. Nasz konsultant skontaktuje się z Tobą wkrótce w celu potwierdzenia szczegółów dostawy.
+      </p>
+      <button onclick="document.getElementById('successModal').style.display='none'"
+        style="background-color:#28a745; color:white; padding:10px 20px; border:none; border-radius:5px; cursor:pointer; font-size:16px; font-weight:bold;">
+        OK
+      </button>
+    </div>
+  </div>
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      var urlParams = new URLSearchParams(window.location.search);
+      if (urlParams.get('status') === 'success') {
+        var modal = document.getElementById('successModal');
+        if (modal) {
+          modal.style.display = 'flex'; // Ensure flex for centering
+        }
+
+        if (typeof gtag === 'function') {
+          gtag('event', 'conversion', {
+            'send_to': 'AW-17904893624/zM4MCKSBze8bELj929lC',
+            'value': 39,
+            'currency': 'USD',
+            'transaction_id': Date.now()
+          });
+        }
+      }
+    });
+  </script>
+  <script src="js/simple-submit.js"></script>
+</body>
+
+</html>
