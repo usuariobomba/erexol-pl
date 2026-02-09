@@ -3,7 +3,7 @@ console.log('=== Script carregado ===');
 // ===== TRADUÇÕES - AJUSTE PARA O IDIOMA CORRETO =====
 var MENSAGENS = {
     nomeInvalido: 'Proszę podać pełne imię i nazwisko',
-    telefoneInvalido: 'Proszę podać poprawny numer telefonu',
+    telefoneInvalido: 'Proszę podać poprawny numer telefonu (np. +48 123 456 789)',
     enviando: 'Wysyłanie...',
     botaoEnviar: 'ZAMÓW TERAZ', // Texto original do botão
     erro: 'Błąd',
@@ -28,7 +28,19 @@ function processSubmit(form) {
         return;
     }
 
-    if (!phone || phone.length < 8) {
+    // Phone validation: Must start with +48 and have exactly 9 digits after
+    // Remove spaces and non-digit characters (except +) for validation check
+    var cleanPhone = phone.replace(/[^\d+]/g, '');
+
+    // Check if it starts with +48
+    if (!cleanPhone.startsWith('+48')) {
+        alert(MENSAGENS.telefoneInvalido);
+        return;
+    }
+
+    // Check if it has exactly 9 digits after +48
+    // Total length should be 3 (+48) + 9 = 12
+    if (cleanPhone.length !== 12) {
         alert(MENSAGENS.telefoneInvalido);
         return;
     }
@@ -115,6 +127,55 @@ function initForm() {
 
     forms.forEach(function (form, index) {
         console.log('⚙️ Configurando formulário #' + index);
+
+        // Find phone input in this form
+        var phoneInput = form.querySelector('input[name="phone"]');
+        if (phoneInput) {
+            // Set initial value if empty
+            if (!phoneInput.value) {
+                phoneInput.value = '+48 ';
+            }
+
+            phoneInput.addEventListener('input', function (e) {
+                var input = e.target;
+                var value = input.value;
+
+                // Remove all non-digit chars
+                var rawDigits = value.replace(/\D/g, '');
+
+                // If the number doesn't start with 48, prepend it.
+                if (!rawDigits.startsWith('48')) {
+                    rawDigits = '48' + rawDigits;
+                }
+
+                // Limit to 11 digits (48 + 9 digits)
+                if (rawDigits.length > 11) {
+                    rawDigits = rawDigits.substring(0, 11);
+                }
+
+                // Format nicely: +48 123 456 789
+                var formatted = '+' + rawDigits;
+                if (rawDigits.length > 2) {
+                    formatted = '+48 ' + rawDigits.substring(2);
+                }
+                if (rawDigits.length > 5) {
+                    formatted = '+48 ' + rawDigits.substring(2, 5) + ' ' + rawDigits.substring(5);
+                }
+                if (rawDigits.length > 8) {
+                    formatted = '+48 ' + rawDigits.substring(2, 5) + ' ' + rawDigits.substring(5, 8) + ' ' + rawDigits.substring(8);
+                }
+
+                if (input.value !== formatted) {
+                    input.value = formatted;
+                }
+            });
+
+            phoneInput.addEventListener('focus', function (e) {
+                if (e.target.value.trim() === '') {
+                    e.target.value = '+48 ';
+                }
+            });
+        }
 
         form.addEventListener('submit', function (e) {
             console.log('🎯 Submit event capturado!');
